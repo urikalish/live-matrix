@@ -408,12 +408,6 @@
     "date": "2026-11-24"
   },
   {
-    "id": "UCxdkv0StDfmn1dXWStAt2tw",
-    "handle": "@flamingf.1562",
-    "name": "Flaming Fire",
-    "date": "2026-11-24"
-  },
-  {
     "id": "UCzaHnTdYgOqf4MA_OaOAJ8g",
     "handle": "@destinwaterusers7092",
     "name": "Destin Water Users",
@@ -426,63 +420,9 @@
     "date": "2026-11-26"
   },
   {
-    "id": "UCo9e_ilRlTxHTCFAcaLR2-w",
-    "handle": "@livecameralivedive6416",
-    "name": "【Kitchen DIVE】Live camera in Tokyo Japan",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "UCW8Dk5-ahwqP1-4fk0pqHCw",
-    "handle": "@serenaresort",
-    "name": "Serena Waterpark &amp; Ski",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "UC-dGHuK8OcC_WIWvNzxysag",
-    "handle": "@LiveCamNatal",
-    "name": "WebcamNatal",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "UC0djAWwMXP22wzocdJR9dWw",
-    "handle": "@JazBazPhilippines",
-    "name": "JazBaz Philippines",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "UC0rJhAKP1lwheT7-1ScnFOg",
-    "handle": "@seatowsouthshore",
-    "name": "Sea Tow South Shore",
-    "date": "2026-11-27"
-  },
-  {
     "id": "UCaEdUtLbgjtDdfZfDYCllXQ",
     "handle": "@Orçamentos.Fácil",
     "name": "Orçamentos Fácil_OSF",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "UCl5P2zJoH1gBdf38AiYALKA",
-    "handle": "@portal5900vm",
-    "name": "Portal 5900",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "UClkczhHdkCogS9eXg2E5s0w",
-    "handle": "@GramadoTV",
-    "name": "Gramado TV",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "UCmGJrhK3VM4BSOGF6g5pmZw",
-    "handle": "@Weercamera",
-    "name": "Weathercam",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "UCOaW0M7OYKYHobYpci2HiWw",
-    "handle": "@VilladelPalmarLoreto",
-    "name": "VilladelPalmarLoreto",
     "date": "2026-11-27"
   },
   {
@@ -498,27 +438,93 @@
     "date": "2026-11-27"
   },
   {
-    "id": "UCtZdd8-WlpOVxDaWbbeTmZQ",
-    "handle": "@BatsiLiveStreaming",
-    "name": "Batsi Live Streaming",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "UCVK-LGmxFkjQEe6eV1NvQ2w",
-    "handle": "@mestocervenykostelec4400",
-    "name": "Město Červený Kostelec",
-    "date": "2026-11-27"
-  },
-  {
     "id": "UCVKqVweZASGMJ1BpiATUCIw",
     "handle": "@MapesofMillport",
     "name": "Mapes of Millport",
     "date": "2026-11-27"
   },
   {
-    "id": "UCyJ_WqTXFf1Wx6YiBR9CHxw",
-    "handle": "@rogerstokes3320",
-    "name": "Roger Stokes",
-    "date": "2026-11-27"
+    "id": "UC2lamMZjjT-Qcq-zIx6NrCw",
+    "handle": "@travelkhh",
+    "name": "高雄旅遊網",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UC2RbTnQ9sr6r1FgbFKf-fOA",
+    "handle": "@LakelandPBSofficial",
+    "name": "Lakeland PBS",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UC5oMexvQVrM4qNNVFK7M7Yw",
+    "handle": "@Sondelaterre",
+    "name": "Le Son de la terre",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UCD1MsyeoR0St_aWxydu9law",
+    "handle": "@toyama_tv",
+    "name": "富山テレビ放送 公式チャンネル",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UCDKFXJj-c-CL7dLBbLBs4ew",
+    "handle": "@jupiterreefclub637",
+    "name": "Jupiter ReefClub",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UCFbd69s_b63mA7qvpnG6U8Q",
+    "handle": "@news8nowcitycam282",
+    "name": "News 8 Now City Cam",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UClSdxxEoPbpZHrujhfQcdow",
+    "handle": "@castrostreetcam2549",
+    "name": "Castro Street Cam 2",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UCm8DGdhRoGe-GPCXfCT65og",
+    "handle": "@YokohamaLive",
+    "name": "横浜港ライブカメラ",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UCp1ojgNJ8mNWdMDsdcMRA2Q",
+    "handle": "@StGeorgeTower",
+    "name": "St. George Tower",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UCqhDq_fKTSgc8LZCa2gGMEg",
+    "handle": "@GavinBHeffernan",
+    "name": "Gavin Heffernan Timelapse Travel ",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UCuboS8tkqptYstvCrAtIZ6g",
+    "handle": "@株式会社技研工房",
+    "name": "株式会社技研工房",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UCv3YkEJyYR5-RZ2BCugrodg",
+    "handle": "@CapeMarina",
+    "name": "Cape Marina",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UCYP2o52KVpbcd8Y23moa2KA",
+    "handle": "@CarolinaWebcamStreaming",
+    "name": "Carolina Webcam Streaming",
+    "date": "2026-11-28"
+  },
+  {
+    "id": "UCZvXaNYIcapCEcaJe_2cP7A",
+    "handle": "@calacademy",
+    "name": "California Academy of Sciences",
+    "date": "2026-11-28"
   }
 ]
