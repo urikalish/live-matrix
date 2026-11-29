@@ -348,12 +348,6 @@
     "date": "2026-11-05"
   },
   {
-    "id": "UCY8asVL_dFu1fYmbS6Osfjg",
-    "handle": "@viewsdrone",
-    "name": "Views from the sky",
-    "date": "2026-11-05"
-  },
-  {
     "id": "UCnuF5fiEc6DdbhDHCQoCAfA",
     "handle": "@AucklandCityViews",
     "name": "Auckland City Views",
@@ -402,22 +396,10 @@
     "date": "2026-11-24"
   },
   {
-    "id": "UCg2SeSF9iIsLdc84jXl_bTg",
-    "handle": "@cubapolak",
-    "name": "CubaLibre",
-    "date": "2026-11-24"
-  },
-  {
     "id": "UCzaHnTdYgOqf4MA_OaOAJ8g",
     "handle": "@destinwaterusers7092",
     "name": "Destin Water Users",
     "date": "2026-11-24"
-  },
-  {
-    "id": "UCKiObhTepfujcMJaqZ9qzsQ",
-    "handle": "@oldbridgeairport618",
-    "name": "Old Bridge Airport",
-    "date": "2026-11-26"
   },
   {
     "id": "UCaEdUtLbgjtDdfZfDYCllXQ",
@@ -444,39 +426,9 @@
     "date": "2026-11-27"
   },
   {
-    "id": "UC2lamMZjjT-Qcq-zIx6NrCw",
-    "handle": "@travelkhh",
-    "name": "高雄旅遊網",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "UC2RbTnQ9sr6r1FgbFKf-fOA",
-    "handle": "@LakelandPBSofficial",
-    "name": "Lakeland PBS",
-    "date": "2026-11-28"
-  },
-  {
     "id": "UC5oMexvQVrM4qNNVFK7M7Yw",
     "handle": "@Sondelaterre",
     "name": "Le Son de la terre",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "UCD1MsyeoR0St_aWxydu9law",
-    "handle": "@toyama_tv",
-    "name": "富山テレビ放送 公式チャンネル",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "UCDKFXJj-c-CL7dLBbLBs4ew",
-    "handle": "@jupiterreefclub637",
-    "name": "Jupiter ReefClub",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "UCFbd69s_b63mA7qvpnG6U8Q",
-    "handle": "@news8nowcitycam282",
-    "name": "News 8 Now City Cam",
     "date": "2026-11-28"
   },
   {
@@ -486,45 +438,51 @@
     "date": "2026-11-28"
   },
   {
-    "id": "UCm8DGdhRoGe-GPCXfCT65og",
-    "handle": "@YokohamaLive",
-    "name": "横浜港ライブカメラ",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "UCp1ojgNJ8mNWdMDsdcMRA2Q",
-    "handle": "@StGeorgeTower",
-    "name": "St. George Tower",
-    "date": "2026-11-28"
-  },
-  {
     "id": "UCqhDq_fKTSgc8LZCa2gGMEg",
     "handle": "@GavinBHeffernan",
     "name": "Gavin Heffernan Timelapse Travel ",
     "date": "2026-11-28"
   },
   {
-    "id": "UCuboS8tkqptYstvCrAtIZ6g",
-    "handle": "@株式会社技研工房",
-    "name": "株式会社技研工房",
-    "date": "2026-11-28"
+    "id": "UC1tBnbs03VJ34oLD8cmJSVw",
+    "handle": "@WebcamTaxi",
+    "name": "Webcamtaxi",
+    "date": "2026-11-29"
   },
   {
-    "id": "UCv3YkEJyYR5-RZ2BCugrodg",
-    "handle": "@CapeMarina",
-    "name": "Cape Marina",
-    "date": "2026-11-28"
+    "id": "UC7bQdkO4Q21ZU1Akc1kKVjA",
+    "handle": "@castrostreetcam4755",
+    "name": "Castro Street Cam 4",
+    "date": "2026-11-29"
   },
   {
-    "id": "UCYP2o52KVpbcd8Y23moa2KA",
-    "handle": "@CarolinaWebcamStreaming",
-    "name": "Carolina Webcam Streaming",
-    "date": "2026-11-28"
+    "id": "UC7WAqB7dyv1t8jKunD-8krA",
+    "handle": "@L.A.FLIGHTS",
+    "name": "L.A FLIGHTS",
+    "date": "2026-11-29"
   },
   {
-    "id": "UCZvXaNYIcapCEcaJe_2cP7A",
-    "handle": "@calacademy",
-    "name": "California Academy of Sciences",
-    "date": "2026-11-28"
+    "id": "UC8qCc7sF9hSjP-U0TiaO5Tw",
+    "handle": "@CliffHouseLive",
+    "name": "Cliff House Live",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "UCE5uxiZBrhwFPwzlSfmdWQA",
+    "handle": "@RailwayLiveCamera",
+    "name": "Tokyo Akabane Live Camera",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "UCRZMs9s1P6o0b1nGibmtkJA",
+    "handle": "@fl5vf9kr5b",
+    "name": "共同通信LiveCamera",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "UCxdkv0StDfmn1dXWStAt2tw",
+    "handle": "@flamingf.1562",
+    "name": "Flaming Fire",
+    "date": "2026-11-29"
   }
 ]
