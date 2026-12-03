@@ -156,12 +156,6 @@
     "date": "2026-07-30"
   },
   {
-    "id": "UC__vsLbIjiHwYy2-zODXipA",
-    "handle": "@Saquaremar",
-    "name": "Saquaremar",
-    "date": "2026-08-25"
-  },
-  {
     "id": "UCzki8JOvVr95qFXmY-pbOqw",
     "handle": "@chumbinho.aviacao.nasnuvens",
     "name": "chumbinho.aviacao.nasnuvens",
@@ -360,12 +354,6 @@
     "date": "2026-11-21"
   },
   {
-    "id": "UC52X5wxOL_s5yw0dQk7NtgA",
-    "handle": "@AssociatedPress",
-    "name": "Associated Press",
-    "date": "2026-11-21"
-  },
-  {
     "id": "UCkEiJMkX7n3rZpZ2PDVc3Ow",
     "handle": "@KominfoGunungkidul",
     "name": "Kominfo Gunungkidul",
@@ -382,12 +370,6 @@
     "handle": "@destinwaterusers7092",
     "name": "Destin Water Users",
     "date": "2026-11-24"
-  },
-  {
-    "id": "UCaEdUtLbgjtDdfZfDYCllXQ",
-    "handle": "@Orçamentos.Fácil",
-    "name": "Orçamentos Fácil_OSF",
-    "date": "2026-11-27"
   },
   {
     "id": "UCtUDoNuFU5NPWJlMfPHKoZw",
@@ -420,51 +402,15 @@
     "date": "2026-11-29"
   },
   {
-    "id": "UCayE6-RHoYoIcnqp36o4Rjg",
-    "handle": "@sebinkarahisarbelediyesi",
-    "name": "Sebinkarahisar Belediyesi",
-    "date": "2026-12-01"
-  },
-  {
-    "id": "UCqZfgk_okjEE3bDlJl90dGQ",
-    "handle": "@HawickTV",
-    "name": "Hawick TV",
-    "date": "2026-12-01"
-  },
-  {
     "id": "UCwyuvrVtIg0xjH2qPufk3RQ",
     "handle": "@BrisbaneLivestream",
     "name": "Brisbane Live",
     "date": "2026-12-01"
   },
   {
-    "id": "UC4BM1oZhL6hnMp13bws6-sg",
-    "handle": "@GrimentzLive",
-    "name": "Grimentz Live",
-    "date": "2026-12-02"
-  },
-  {
     "id": "UCg2SeSF9iIsLdc84jXl_bTg",
     "handle": "@cubapolak",
     "name": "CubaLibre",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "UCGb_c0j3vHX1cJNYhhiAKYA",
-    "handle": "@GoldysFarmSanctuar-vv3vi",
-    "name": "Goldy&#39;s Farm Live (www.GoldysFarm.com)",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "UCha0QKR45iw7FCUQ3-1PnhQ",
-    "handle": "@cafedelmar",
-    "name": "Café del Mar",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "UChFbxcSq9iCfdbu-twIfGuw",
-    "handle": "@martijnrietveld",
-    "name": "Martijn Rietveld",
     "date": "2026-12-02"
   },
   {
@@ -474,21 +420,69 @@
     "date": "2026-12-02"
   },
   {
-    "id": "UCtZEp-JUvGtQbOG6PDKDuHQ",
-    "handle": "@sparebank1nordvest",
-    "name": "SpareBank 1 Nordmøre",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "UCYIYTY6_2jB145WxIYdyR1A",
-    "handle": "@pozowindswebcam4221",
-    "name": "PozoWinds Official ",
-    "date": "2026-12-02"
-  },
-  {
     "id": "UCzK4mZybYjXr6kiPcSNwWJg",
     "handle": "@AquaTerraZoo",
     "name": "Haus des Meeres Aqua Terra Zoo",
     "date": "2026-12-02"
+  },
+  {
+    "id": "UC2Sk0aXLq3ADkH_USGPKT_Q",
+    "handle": "@explorebears",
+    "name": "Explore Bears",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "UC7KUFEpqlSDLWewaBjr6a8w",
+    "handle": "@enjoyspi",
+    "name": "South Padre Island",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "UCjTllvb0Hsbcqax875Fw0VQ",
+    "handle": "@roger5807",
+    "name": "Roger Willis",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "UClONWXOnZqm8lPKTNqvi2og",
+    "handle": "@LuftraAI",
+    "name": "Luftra Aviation",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "UCm9zLeJlfz7jRT_6vff70_w",
+    "handle": "@AirportAction",
+    "name": "Airport Action",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "UCQX5vohCVn-R4Jl1DFPItuA",
+    "handle": "@nycferry",
+    "name": "NYC Ferry",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "UCr7GtOadmMI2KMfei9yElxQ",
+    "handle": "@Billyforce",
+    "name": "Billyforce Entertainment",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "UCRZplV8vE67bgCI6_3sm3mQ",
+    "handle": "@TANUKIYA",
+    "name": "たぬきやLIVE",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "UCUZZJpUgv-Pg6nlO_Zxbl6g",
+    "handle": "@nexsulconectividade",
+    "name": "Nexsul Conectividade",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "UCXCRtOlf5p2fQnaWCrKigTA",
+    "handle": "@viviendasvacacionalescante8718",
+    "name": "Viviendas Vacacionales Canteras Vista Playa",
+    "date": "2026-12-03"
   }
 ]
