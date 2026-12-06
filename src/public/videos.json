@@ -353,12 +353,7 @@
     "id": "UC0MrPkKoR10dziKUa6JUwIg",
     "handle": "@panov.d.daniel",
     "name": "Даниел Панов",
-    "videos": [
-      {
-        "id": "levAJIKGZ6Y",
-        "title": "На живо от Велико Търново"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UC0R-K3crhMX9jzswbmfIORw",
@@ -624,18 +619,22 @@
     "id": "UC13OHbp8jtFgUgRD2YASQ8g",
     "handle": "@Tahug",
     "name": "Tahug",
-    "videos": []
+    "videos": [
+      {
+        "id": "qHSAOT2Si18",
+        "title": "🔴LIVE:: Mahatun Plaza Ploenchit"
+      },
+      {
+        "id": "a_bUVExv_Cg",
+        "title": "🔴LIVE: Petchaburi Road, Bangkok"
+      }
+    ]
   },
   {
     "id": "UC15QFO-cdISk-4Sn5CPd78g",
     "handle": "@niagarafallslive1566",
     "name": "Niagara Falls Live",
-    "videos": [
-      {
-        "id": "7gBzLGlJnwk",
-        "title": "Niagara Falls Live"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UC19vhjk8B1TfPQylbrCQnQg",
@@ -778,16 +777,7 @@
     "id": "UC1sRvHkvcwUkVipMpCv2mjQ",
     "handle": "@salisburybeachpavilioncameras",
     "name": "Salisbury Beach Pavilion Cameras",
-    "videos": [
-      {
-        "id": "by7PwZvV_CU",
-        "title": "Salisbury Beach Camera South"
-      },
-      {
-        "id": "870YJO-cr_w",
-        "title": "Salisbury Beach Camera North"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UC1tBnbs03VJ34oLD8cmJSVw",
@@ -1777,8 +1767,8 @@
     "name": "TBS NEWS DIG Powered by JNN",
     "videos": [
       {
-        "id": "ZWW3FggNNEM",
-        "title": "【ニュースライブ】最新ニュースまとめ（Japan News Digest）（12月6日）｜TBS NEWS DIG"
+        "id": "gCbe-Yd6jxk",
+        "title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月7日）｜TBS NEWS DIG"
       },
       {
         "id": "u7kCTaCX_J4",
@@ -1899,7 +1889,12 @@
     "id": "UC6bRB9N7EyMijsauPttAvfg",
     "handle": "@skarsvagbygdelaglivecam9253",
     "name": "Skarsvåg bygdelag live cam",
-    "videos": []
+    "videos": [
+      {
+        "id": "iMqrD-HBDGo",
+        "title": "Skarsvåg Live"
+      }
+    ]
   },
   {
     "id": "UC6hcr5RRZvTtSfsNJ2MLj2Q",
@@ -2958,12 +2953,7 @@
     "id": "UC8qCc7sF9hSjP-U0TiaO5Tw",
     "handle": "@CliffHouseLive",
     "name": "Cliff House Live",
-    "videos": [
-      {
-        "id": "sgZSFBvmfiQ",
-        "title": "Gran Canaria Live Stream: Soundscape, Sea & Calm"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UC8sXqdHFnwpVoOuOZmx1-kw",
@@ -3716,8 +3706,8 @@
     "name": "歌舞伎町 ライブ ちゃんねる『 Kabukicho Live Channel 』",
     "videos": [
       {
-        "id": "awGGgb7fC-8",
-        "title": "【 Archive】 2026-12-07『03:00～』東京都 新宿 歌舞伎町 ライブ カメラ_1"
+        "id": "F-G_tFj2tcY",
+        "title": "【 Archive】 2026-12-07『06:00～』東京都 新宿 歌舞伎町 ライブ カメラ_1"
       },
       {
         "id": "DjdUEyjx8GM",
@@ -3810,7 +3800,20 @@
     "id": "UCD1MsyeoR0St_aWxydu9law",
     "handle": "@toyama_tv",
     "name": "富山テレビ放送 公式チャンネル",
-    "videos": []
+    "videos": [
+      {
+        "id": "RQCfW6u7tYQ",
+        "title": "【氷見市】お天気カメラライブ配信【富山県】"
+      },
+      {
+        "id": "IAdFjoGEoII",
+        "title": "【富山テレビ】北アルプス立山室堂お天気カメラ ライブ配信"
+      },
+      {
+        "id": "iZzGYJ6aSvQ",
+        "title": "【富山テレビ】お天気カメラライブ配信"
+      }
+    ]
   },
   {
     "id": "UCD3fPz7PdO06e8k75nIwifQ",
@@ -3904,16 +3907,7 @@
     "id": "UCDPUOq2ADKZwRleMUImX-Ww",
     "handle": "@WeatherEvents",
     "name": "WeatherEvents",
-    "videos": [
-      {
-        "id": "PyZfwj-F1D4",
-        "title": "Aberdour Live Streaming WeatherCam - FifeWeather.co.uk"
-      },
-      {
-        "id": "T09aQp1CqBI",
-        "title": "Lochgelly Live Streaming WeatherCam - FifeWeather.co.uk"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCDQ9-OMttGoiRHzLrg-xKRA",
@@ -5613,10 +5607,6 @@
     "name": "Belle Imagery",
     "videos": [
       {
-        "id": "m2E77dGZ5eE",
-        "title": "Pickwick A vs Pickwick B"
-      },
-      {
         "id": "XLDtjtfqIYw",
         "title": "Barbados Live Airport Stream (BGI) - 24 HR - Winter Season Edition"
       }
@@ -5732,10 +5722,6 @@
         "title": "🔴 Blvd. Jesús María Ramón - Live Cam Acuña Coah. / Del Rio Tx."
       },
       {
-        "id": "Gu3ullPno9w",
-        "title": "🔴Carretera Presa la Amistad- Live Cam / Live Music ♫   24/7"
-      },
-      {
         "id": "fibGVt7w618",
         "title": "🔴Por La Guerrero - Live Cam / Live Music ♫  24/7"
       },
@@ -5784,10 +5770,6 @@
       {
         "id": "RMjn5B5X3xo",
         "title": "Aves de Segovia 🔴 DIRECTO (Cámara 91 | Acueducto de Segovia)"
-      },
-      {
-        "id": "xJ74wW-hE1k",
-        "title": "🔴 PRIMER DOCUMENTAL de Fauna Salvaje en TIEMPO REAL 24/7/365 | Directo Natura"
       },
       {
         "id": "6d6yK8f6qxs",
@@ -6509,16 +6491,7 @@
     "id": "UCOAjX8pc2fY1S5AqsXvZywg",
     "handle": "@SantuariodeFatimaoficial",
     "name": "Santuário de Fátima",
-    "videos": [
-      {
-        "id": "8Rzq8IlqaGE",
-        "title": "Capelinha das Aparições"
-      },
-      {
-        "id": "HN8vhpcFKqg",
-        "title": "Santuário de Fátima"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCOC5E1x-2E_o_ob5IsEhhqQ",
@@ -7498,24 +7471,7 @@
     "id": "UCRy7SsOEylUcaFoOaaF7VXQ",
     "handle": "@caberfaepeaks186",
     "name": "Caberfae Peaks",
-    "videos": [
-      {
-        "id": "v9KxVxwzU9g",
-        "title": "Caberfae Peaks - South Peak"
-      },
-      {
-        "id": "DYIAd-5x48w",
-        "title": "Caberfae Peaks- East Peak Triple"
-      },
-      {
-        "id": "H8eQ0D_tQis",
-        "title": "Caberfae Peaks - North Peak"
-      },
-      {
-        "id": "tq-COKfY29I",
-        "title": "Caberfae Peaks - Arlo's Deck"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCS1L1W8fD5AhyVsBFbELCfA",
@@ -7665,7 +7621,24 @@
     "id": "UCT-PZ211r3_9mFdF0zC1HHg",
     "handle": "@kachimai",
     "name": "十勝毎日新聞",
-    "videos": []
+    "videos": [
+      {
+        "id": "hfs857Tsfcg",
+        "title": "十勝大橋ライブカメラ Live Camera in Tokachi Big Bridge over the Tokachi river, Hokkaido in Japan"
+      },
+      {
+        "id": "3nsYPW9PtDY",
+        "title": "とかち帯広空港ライブカメラ Live Camera in The Tokachi-Obihiro Airport, Hokkaido in Japan"
+      },
+      {
+        "id": "nvtohNsjbY4",
+        "title": "JR帯広駅ライブカメラ Live Camera in The JR Obihiro Station, Hokkaido in Japan"
+      },
+      {
+        "id": "MXabd7Nac7E",
+        "title": "十勝川白鳥大橋ライブカメラ（十勝川温泉第一ホテル屋上より） Live Camera in The Hakutyo Bridge of Tokachi River, Hokkaido in Japan"
+      }
+    ]
   },
   {
     "id": "UCT4jEYvUdpdN9oUALaypGfQ",
@@ -8083,12 +8056,7 @@
     "id": "UCVUyX8T-vYwJYraM6957r9Q",
     "handle": "@gosenjaku-hotel",
     "name": "GOSENJAKU HOTEL KAMIKOCHI",
-    "videos": [
-      {
-        "id": "Iv2VUE_UhRQ",
-        "title": "[4K] 上高地河童橋ライブカメラ KAMIKOCHI KAPPA-BASHI LIVE CAMERA"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCVcXIDytvkhJibfTwqwwzNQ",
@@ -11342,9 +11310,14 @@
   },
   {
     "id": "UCkiqDO1CTcCyxlsGXnC8WvA",
-    "handle": "",
-    "name": "",
-    "videos": []
+    "handle": "@campidlewoodlive",
+    "name": "Camp Idlewood Live Cam",
+    "videos": [
+      {
+        "id": "RjVZXgl_PdE",
+        "title": "Camp Idlewood Live Webcam"
+      }
+    ]
   },
   {
     "id": "UCl5P2zJoH1gBdf38AiYALKA",
@@ -12312,12 +12285,7 @@
     "id": "UCp1ojgNJ8mNWdMDsdcMRA2Q",
     "handle": "@StGeorgeTower",
     "name": "St. George Tower",
-    "videos": [
-      {
-        "id": "1kvGNR_A3DY",
-        "title": "Live NYC Brooklyn Bridge, Lower Manhattan & New York Harbor Cam"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCp2wwvvhIxKlh44p7tH-s_w",
@@ -12471,7 +12439,16 @@
     "id": "UCpkcJlssp52fP6xHFUYT9ag",
     "handle": "@mbl_is",
     "name": "mbl.is",
-    "videos": []
+    "videos": [
+      {
+        "id": "WuBmLBuvKYA",
+        "title": "Views from Perlan in Reykjavík, Iceland"
+      },
+      {
+        "id": "L8i9G8jhWao",
+        "title": "LIVE from Hagafell - Close up - Iceland volcano eruption"
+      }
+    ]
   },
   {
     "id": "UCprCdxrg_u9E9hhc-MZDk5A",
@@ -12727,7 +12704,7 @@
     "name": "Hawick TV",
     "videos": [
       {
-        "id": "LAdkIwmAk8U",
+        "id": "beQZO0zKshE",
         "title": "Hawick TV LiveCam - The High Street"
       }
     ]
@@ -14010,32 +13987,7 @@
     "id": "UCwNfkYp9gKIvQDN1kPhpCsQ",
     "handle": "@FSTNET-ro9cc",
     "name": "F.S.T. NET 大阪",
-    "videos": [
-      {
-        "id": "PMRS9uENB6E",
-        "title": "大阪ライブカメラ　【LIVE】Ｆ.Ｓ.Ｔ.ＮＥＴ提供  大阪　ライブカメラ　北新地本通　ダーリンビル"
-      },
-      {
-        "id": "ztXjQgNxi4o",
-        "title": "大阪ライブカメラ　大阪・コリアタウン【LIVE】24時間ライブカメラ｜超高感度カラー｜街の様子・観光・防犯｜FST.NET"
-      },
-      {
-        "id": "aVAO2wSUsPo",
-        "title": "大阪ライブカメラ　【LIVE】大阪・心斎橋　（長堀通り交差）新橋交差点　F.S.T.NET提供　高感度・高画質ライブカメラ"
-      },
-      {
-        "id": "YZMZSqz9fx8",
-        "title": "大阪ライブカメラ　【LIVE】大阪 心斎橋 ユニクロ前 24時間ライブカメラ｜高感度屋外IPカメラ配信｜FST.NET"
-      },
-      {
-        "id": "9UYFGM8CGt0",
-        "title": "大阪ライブカメラ【LIVE】Ｆ.Ｓ.Ｔ.ＮＥＴ 提供✨ 超高感度ライブカメラ 　門真市コストコ　三井アウトレット前"
-      },
-      {
-        "id": "K2r6YQhLqCg",
-        "title": "大阪ライブカメラ【LIVE】 門真IC 北行 ライブカメラ映像配信中！🌙 夜間でも遠くまで鮮明に映せる “超高感度ネットワークカメラ” を設置。渋滞情報のチェックや、周辺の交通状況確認に"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCwTBv_iSPKJZ8jAeeDPJZnw",
@@ -14047,12 +13999,7 @@
     "id": "UCwVl4_BwKI7SXN4tztuR7Fg",
     "handle": "@townsvilleport",
     "name": "Port of Townsville",
-    "videos": [
-      {
-        "id": "EabbsMllaIc",
-        "title": "Truck Queue Cam"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCwYQ0fEcfhpVdmzVF2jr2gA",
@@ -14127,7 +14074,52 @@
     "id": "UCwzJctz6m-0wG_evkheecZA",
     "handle": "@fujiyamanavi",
     "name": "フジヤマNAVI",
-    "videos": []
+    "videos": [
+      {
+        "id": "YCtAXDnsyYY",
+        "title": "「箱根遊船 SORAKAZE」ライブカメラ  / Live camera ”SORAKAZE”(Hakone Cruise Ship)"
+      },
+      {
+        "id": "Joer2U0vki4",
+        "title": "富士山二合目のテーマパーク「ぐりんぱ」（静岡県）ライブカメラ/ \"Live Camera of 'Grinpa' Theme Park at the 2nd Station of Mt. Fuji"
+      },
+      {
+        "id": "4zTR72UGZ04",
+        "title": "河口湖遊覧船「天晴(あっぱれ)」ライブカメラ／Lake Kawaguchiko Sightseeing Boat \"Appare\""
+      },
+      {
+        "id": "nh0TUmU-Sko",
+        "title": "忍野しのびの里ライブカメラ／Live stream of Mt.Fuji from \"Oshino Ninja Village\""
+      },
+      {
+        "id": "0KMeH_vh0Bk",
+        "title": "FUJISAN ROOFTOP TERRACE 富士山駅屋上ライブカメラ／“FUJISAN ROOFTOP TERRACE”,Fujikyu Railway Mt.Fuji Station"
+      },
+      {
+        "id": "_6nLps25Kws",
+        "title": "FUJIYAMAタワーライブカメラ／Live stream of Mt.Fuji from \"FUJIYAMA TOWER\" , Fuji-Q Highland"
+      },
+      {
+        "id": "JGyGoXlKZmw",
+        "title": "富士本栖湖リゾート（富士芝桜まつり会場）ライブカメラ / Live Camera ”Fuji Motosuko Resort”"
+      },
+      {
+        "id": "jBPc3TGZin8",
+        "title": "十国峠ライブカメラ（駿河湾ビュー）Live from Hakone-Jukkoku Pass"
+      },
+      {
+        "id": "Gn2CJjzY068",
+        "title": "ホテルマウント富士ライブカメラ/Live Camera Hotel Mt.fuji"
+      },
+      {
+        "id": "4Hro9QIrsYA",
+        "title": "十国峠ライブカメラ（富士山ビュー） / Live Camera Jukkoku（view of Mt.Fuji）"
+      },
+      {
+        "id": "Sv9hcJ3k5h4",
+        "title": "【4K】富士山ライブカメラ / 4K Live Camera Mt.FUJI　～河口湖～富士山パノラマロープウェイ"
+      }
+    ]
   },
   {
     "id": "UCx6ra-kP4Z2kZQfu5zTX1vA",
@@ -14418,12 +14410,7 @@
     "id": "UCxdkv0StDfmn1dXWStAt2tw",
     "handle": "@flamingf.1562",
     "name": "Flaming Fire",
-    "videos": [
-      {
-        "id": "pX_AHaBRIBI",
-        "title": "Stockholm city live cam 20261206"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCxjUtr1FAYbl5H8QhPzf5_g",
@@ -14578,12 +14565,7 @@
     "id": "UCyJ_WqTXFf1Wx6YiBR9CHxw",
     "handle": "@rogerstokes3320",
     "name": "Roger Stokes",
-    "videos": [
-      {
-        "id": "HsEDO4JgTiM",
-        "title": "Woodbury webcam live!"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCycdLbuODd-iBKVR13zfPsg",
