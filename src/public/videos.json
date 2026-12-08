@@ -276,6 +276,10 @@
     "name": "Chamberlin Nature",
     "videos": [
       {
+        "id": "z9iRUzmXhBQ",
+        "title": "Sharp Park Beach, Pacifica CA 4K Live"
+      },
+      {
         "id": "3vqiXAw1Km4",
         "title": "Pacifica Pier and Beach, Pacifica CA 4k Live"
       },
@@ -286,10 +290,6 @@
       {
         "id": "BrUaOjjXgZM",
         "title": "Pacifica Pier Closeup, Pacifica, CA 4k Live"
-      },
-      {
-        "id": "lmec_rcEIL4",
-        "title": "Sharp Park Beach, Pacifica CA 4K Live"
       }
     ]
   },
@@ -353,7 +353,12 @@
     "id": "UC0MrPkKoR10dziKUa6JUwIg",
     "handle": "@panov.d.daniel",
     "name": "Даниел Панов",
-    "videos": []
+    "videos": [
+      {
+        "id": "levAJIKGZ6Y",
+        "title": "На живо от Велико Търново"
+      }
+    ]
   },
   {
     "id": "UC0R-K3crhMX9jzswbmfIORw",
@@ -361,8 +366,8 @@
     "name": "AVIATION TV",
     "videos": [
       {
-        "id": "a7EAmVA3Rbo",
-        "title": "🔴 LIVE 24/7 Lisbon Airport Live Cam 06.12.2026 • Plane Spotting • Direto Aeroporto Lisboa Ao Vivo"
+        "id": "omyo14XsPKU",
+        "title": "🔴 LIVE 24/7 Lisbon Airport Live Cam 07.12.2026 • Plane Spotting • Direto Aeroporto Lisboa Ao Vivo"
       },
       {
         "id": "K5yKziZPblY",
@@ -374,7 +379,12 @@
     "id": "UC0aRRZkVrO_0nqfuXYaL_Cg",
     "handle": "@municipiulresita3730",
     "name": "Municipiul Reșița",
-    "videos": []
+    "videos": [
+      {
+        "id": "22Qz-cMUNm0",
+        "title": "Stream live de la Municipiul Reșița"
+      }
+    ]
   },
   {
     "id": "UC0aRUMUvwJ-7xx0mfNwhVZA",
@@ -392,6 +402,10 @@
     "handle": "@JazBazPhilippines",
     "name": "JazBaz Philippines",
     "videos": [
+      {
+        "id": "6nZVje5VT1M",
+        "title": "🔴 PHILIPPINES Live camera Majah & Carolina Family Area, Davao City #philippines"
+      },
       {
         "id": "86JiBomoLXo",
         "title": "🔴LIVE CAM Bar Illustre Restobar Club - Downtown Davao City #philippines"
@@ -610,8 +624,8 @@
     "name": "Dunedin, New Zealand - Live Webcam",
     "videos": [
       {
-        "id": "fHQXt3iYwTU",
-        "title": "Dunedin, NZ - Live Webcam (4K): 06-12-2026 03:00 to 15:00"
+        "id": "ViHgUAsHYw0",
+        "title": "Dunedin, NZ - Live Webcam (4K): 07-12-2026 03:00 to 15:00"
       }
     ]
   },
@@ -634,7 +648,12 @@
     "id": "UC15QFO-cdISk-4Sn5CPd78g",
     "handle": "@niagarafallslive1566",
     "name": "Niagara Falls Live",
-    "videos": []
+    "videos": [
+      {
+        "id": "7gBzLGlJnwk",
+        "title": "Niagara Falls Live"
+      }
+    ]
   },
   {
     "id": "UC19vhjk8B1TfPQylbrCQnQg",
@@ -777,7 +796,16 @@
     "id": "UC1sRvHkvcwUkVipMpCv2mjQ",
     "handle": "@salisburybeachpavilioncameras",
     "name": "Salisbury Beach Pavilion Cameras",
-    "videos": []
+    "videos": [
+      {
+        "id": "by7PwZvV_CU",
+        "title": "Salisbury Beach Camera South"
+      },
+      {
+        "id": "870YJO-cr_w",
+        "title": "Salisbury Beach Camera North"
+      }
+    ]
   },
   {
     "id": "UC1tBnbs03VJ34oLD8cmJSVw",
@@ -1002,12 +1030,7 @@
     "id": "UC2rLp3oabfy2jyCQEzm-rlA",
     "handle": "@canaldoaviao7789",
     "name": "CANAL DO AVIÃO",
-    "videos": [
-      {
-        "id": "25jcogQMA_k",
-        "title": "✈️Ao Vivo Aeroporto  -  Bertram Luiz Leupolz! ✈️"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UC2vFqVSayMxRneC9WuW2t4A",
@@ -1077,20 +1100,20 @@
     "name": "ConexãoDCTV - Oficial",
     "videos": [
       {
+        "id": "XIo9QIA2Kmw",
+        "title": "🔴 BALNEÁRIO CAMBORIÚ AO VIVO | Praia Central – Sentido Barra Sul | Hotel Marambaia | ConexãoDCTV"
+      },
+      {
+        "id": "5DGanZ-02mE",
+        "title": "🔴 BALNEÁRIO CAMBORIÚ AO VIVO | Vista Exclusiva da Roda FG – SC | 24H"
+      },
+      {
         "id": "geIqGgZp3xg",
         "title": "ITAJAÍ SC AO VIVO | PORTO DE ITAJAÍ – 2K – FASTSIGNAL | CONEXÃODCTV"
       },
       {
-        "id": "iNJzHVApiTo",
-        "title": "🔴 AO VIVO | NOVA CÂMERA – 5ª Avenida x Rua Corupá | Balneário Camboriú/SC"
-      },
-      {
         "id": "u4s2WlwuL5M",
         "title": "BALNEÁRIO CAMBORIÚ SC AO VIVO | PRAIA CENTRAL / RODA GIGANTE | CONEXÃODCTV"
-      },
-      {
-        "id": "yeUlBrjRT4g",
-        "title": "ITAJAÍ SC AO VIVO | BR-101 – SENTIDO NORTE – BORRACHARIA 101 | CONEXÃODCTV"
       },
       {
         "id": "6nBg1oTuixA",
@@ -1674,7 +1697,12 @@
     "id": "UC5oMexvQVrM4qNNVFK7M7Yw",
     "handle": "@Sondelaterre",
     "name": "Le Son de la terre",
-    "videos": []
+    "videos": [
+      {
+        "id": "VmiLgDoovqM",
+        "title": "🔴 Live Webcam Paris - La Seine et Notre Dame Ambiance en direct du bateau \"Le Son de la Terre\""
+      }
+    ]
   },
   {
     "id": "UC5sls141Xdq9tQdxCv4In7A",
@@ -1767,8 +1795,12 @@
     "name": "TBS NEWS DIG Powered by JNN",
     "videos": [
       {
-        "id": "gCbe-Yd6jxk",
-        "title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月7日）｜TBS NEWS DIG"
+        "id": "kmbSGMa2FBg",
+        "title": "【ニュースライブ】昼のニュース（Japan News Digest Live）最新情報など（12月8日）｜TBS NEWS DIG"
+      },
+      {
+        "id": "vP6eBHm2Kwo",
+        "title": "【関芳弘 文科大臣・リプレイ】閣議後会見 野党が連日厳しく追及　会期末まであと1週間（2026年12月8日午前10時10分～LIVE配信）｜TBS NEWS DIG"
       },
       {
         "id": "u7kCTaCX_J4",
@@ -1902,11 +1934,11 @@
     "name": "Pontal NeTv - Internet 100% Fibra",
     "videos": [
       {
-        "id": "cz8eTwnBth8",
+        "id": "NC9fdsFbqtc",
         "title": "Câmera Exclusiva para Membros - Arraial do Cabo Ao Vivo"
       },
       {
-        "id": "EGvlQoxwehI",
+        "id": "GPayZp4dSEI",
         "title": "🔴 AO VIVO: Arraial do Cabo AGORA 🇧🇷 | Praia em Tempo Real  🟢🟡"
       }
     ]
@@ -1926,12 +1958,7 @@
     "id": "UC6q_hfBThkGdmQ5Vb4kWjWA",
     "handle": "@FlightFocus365",
     "name": "Flight Focus 365",
-    "videos": [
-      {
-        "id": "Uv3Armzzzac",
-        "title": "Heathrow Airport Live - Sunday 6th December 2026"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UC6qrG3W8SMK0jior2olka3g",
@@ -1997,10 +2024,6 @@
       {
         "id": "TPGY7UYzbKw",
         "title": "EarthCam Live: Snowman Cam - Animals and Wildlife (Gaylord, Michigan)"
-      },
-      {
-        "id": "P3sGke9M59o",
-        "title": "EarthCam Live: Philadelphia, PA"
       },
       {
         "id": "YeEMPcYCbgQ",
@@ -2598,6 +2621,14 @@
     "name": "Boston and Maine Live",
     "videos": [
       {
+        "id": "ZGj9qE6bNGc",
+        "title": "Monson, Maine US Ice Cam 2 - Live"
+      },
+      {
+        "id": "VWYRLmJGg_8",
+        "title": "Monson, Maine US - Live"
+      },
+      {
         "id": "hN7NhP-cCk8",
         "title": "Greenville, Maine - Airport Cam Live"
       },
@@ -3121,7 +3152,7 @@
     "name": "DestinationYellowstone",
     "videos": [
       {
-        "id": "VCKllT5jXDs",
+        "id": "g1s2WAx5DPQ",
         "title": "Rendezvous Ski Trails webcam"
       }
     ]
@@ -3525,8 +3556,8 @@
     "name": "Val d&#39;Isère Online",
     "videos": [
       {
-        "id": "Zsfw8FosqOg",
-        "title": "🔴 LIVE - Happy sunny Sunday - Your Window To Val d’Isère"
+        "id": "A5kAvR5qB7A",
+        "title": "🔴 LIVE - Clear sky, cold night - Your Window To Val d’Isère"
       }
     ]
   },
@@ -3706,8 +3737,8 @@
     "name": "歌舞伎町 ライブ ちゃんねる『 Kabukicho Live Channel 』",
     "videos": [
       {
-        "id": "F-G_tFj2tcY",
-        "title": "【 Archive】 2026-12-07『06:00～』東京都 新宿 歌舞伎町 ライブ カメラ_1"
+        "id": "xhaBL89vfu8",
+        "title": "【 Archive】 2026-12-08『09:00～』東京都 新宿 歌舞伎町 ライブ カメラ_1"
       },
       {
         "id": "DjdUEyjx8GM",
@@ -3791,7 +3822,7 @@
     "name": "Ruta Fiscal PN Puentes internacionales I y II",
     "videos": [
       {
-        "id": "132QAFjJ-FA",
+        "id": "xJ61cWGEj_U",
         "title": "Transmisión en vivo de ruta fiscal Piedras Negras Puente Internacional 2"
       }
     ]
@@ -3907,7 +3938,16 @@
     "id": "UCDPUOq2ADKZwRleMUImX-Ww",
     "handle": "@WeatherEvents",
     "name": "WeatherEvents",
-    "videos": []
+    "videos": [
+      {
+        "id": "PyZfwj-F1D4",
+        "title": "Aberdour Live Streaming WeatherCam - FifeWeather.co.uk"
+      },
+      {
+        "id": "T09aQp1CqBI",
+        "title": "Lochgelly Live Streaming WeatherCam - FifeWeather.co.uk"
+      }
+    ]
   },
   {
     "id": "UCDQ9-OMttGoiRHzLrg-xKRA",
@@ -3915,8 +3955,8 @@
     "name": "Khao Lak Land Discovery",
     "videos": [
       {
-        "id": "YmUYeyZccyc",
-        "title": "🔴 Khao Lak Webcam - Phang Nga, Thailand 🇹🇭 07-Dec-2026 00:10"
+        "id": "aQiPyyQqQSs",
+        "title": "🔴 Khao Lak Webcam - Phang Nga, Thailand 🇹🇭 08-Dec-2026 00:06"
       }
     ]
   },
@@ -4022,7 +4062,12 @@
     "id": "UCE5uxiZBrhwFPwzlSfmdWQA",
     "handle": "@RailwayLiveCamera",
     "name": "Tokyo Akabane Live Camera",
-    "videos": []
+    "videos": [
+      {
+        "id": "MQ46mF4xnfg",
+        "title": "🚅[LIVE]鉄道ライブカメラ(東京 赤羽駅周辺) Tokyo Japan Train Live Camera"
+      }
+    ]
   },
   {
     "id": "UCE7o7gjNuTgEZgZVZSUiuCw",
@@ -4221,6 +4266,10 @@
     "name": "Park Rapids Downtown Business Association",
     "videos": [
       {
+        "id": "C1uivrcaOG8",
+        "title": "Park Rapids Downtown South View"
+      },
+      {
         "id": "xgy1MJ87D0U",
         "title": "Park Rapids Downtown North View"
       }
@@ -4318,8 +4367,8 @@
     "name": "MRO北陸放送公式チャンネル",
     "videos": [
       {
-        "id": "_8Nfugb5IPY",
-        "title": "【12月4日 石川県内ニュースまとめ】輪島にコミュニティー拠点「わじまぁと」オープン／輪島市別所谷町の県道 片側交互で通行再開／日韓首脳会談 来年1月に福井の温泉地で開催／「におい展」金沢初上陸…など"
+        "id": "mo17Li1iR9Y",
+        "title": "【12月7日 石川県内ニュースまとめ】来年の百万石行列 お松の方に松井祐香里さん／マンジャロ 糖尿病治療以外使用に医師は／新「県長寿社会プラン」策定へ／テルマエ・ロマエ最新作に込めた能登への想い…など"
       },
       {
         "id": "gf7atQQirv4",
@@ -4446,8 +4495,16 @@
     "name": "Beach Life Cams",
     "videos": [
       {
+        "id": "EDBzxPZcctY",
+        "title": "Weymouth Mainline Railcam: 24/7 Train Arrivals & Departures | Dorset, UK"
+      },
+      {
+        "id": "A-Otz4-ieXQ",
+        "title": "Boscombe Beach Live Webcam @  Urban Reef"
+      },
+      {
         "id": "83sCcioKwWk",
-        "title": "🔴 Tower Bridge Live Webcam, London | View from The Harpy Houseboat"
+        "title": "Tower Bridge Live Webcam, London | View from The Harpy Houseboat"
       },
       {
         "id": "P-NlDyi02LM",
@@ -4464,10 +4521,6 @@
       {
         "id": "-BX78IEUC98",
         "title": "Overcombe Beach Live Webcam @  Cafe Oasis"
-      },
-      {
-        "id": "sv_quW9EtSA",
-        "title": "Sidmouth Beach (UK) Live Webcam @ Bedford Hotel & Pea Green Boat Cafe"
       },
       {
         "id": "GqfP8KWqPJI",
@@ -4636,7 +4689,16 @@
     "id": "UCGb_c0j3vHX1cJNYhhiAKYA",
     "handle": "@GoldysFarmSanctuar-vv3vi",
     "name": "Goldy&#39;s Farm Live (www.GoldysFarm.com)",
-    "videos": []
+    "videos": [
+      {
+        "id": "nN70_WKWprY",
+        "title": "Goldy's Farm Courtyard"
+      },
+      {
+        "id": "2wxb18scC_4",
+        "title": "Goldy's Farm Arena"
+      }
+    ]
   },
   {
     "id": "UCGfre1YJATN850wNq-jzgEw",
@@ -4892,7 +4954,7 @@
       },
       {
         "id": "fWYWcFH4w_I",
-        "title": "🔴 PRAIA DE SANTOS AO VIVO EM 4K | Gonzaga e Canal 2 — Clima e Mar Agora"
+        "title": "🔴Santos AO VIVO EM 4K | Gonzaga e Canal 2 — Clima e Mar Agora - Olhar 013"
       },
       {
         "id": "2b7hMgHZYKs",
@@ -4900,7 +4962,7 @@
       },
       {
         "id": "IxCB3lABJEs",
-        "title": "🔴 Quiosque BAMBU BAR MILIONÁRIOS -  São Vicente ao vivo  @olhar013 Janela MILIONÁRIOS"
+        "title": "🔴  São Vicente AO VIVO | Quiosque BAMBU BAR MILIONÁRIOS -  @olhar013 Janela MILIONÁRIOS"
       }
     ]
   },
@@ -5607,6 +5669,10 @@
     "name": "Belle Imagery",
     "videos": [
       {
+        "id": "06RLg5L9qew",
+        "title": "St. Andrew vs St. Joseph - BCCP 2026"
+      },
+      {
         "id": "XLDtjtfqIYw",
         "title": "Barbados Live Airport Stream (BGI) - 24 HR - Winter Season Edition"
       }
@@ -5772,6 +5838,10 @@
         "title": "Aves de Segovia 🔴 DIRECTO (Cámara 91 | Acueducto de Segovia)"
       },
       {
+        "id": "xJ74wW-hE1k",
+        "title": "🔴 PRIMER DOCUMENTAL de Fauna Salvaje en TIEMPO REAL 24/7/365 | Directo Natura"
+      },
+      {
         "id": "6d6yK8f6qxs",
         "title": "Observatorio del río Tajo en Monfragüe (Cámara 73 | Cáceres) 🔴 DIRECTO"
       },
@@ -5795,7 +5865,7 @@
     "name": "Lakefront Live",
     "videos": [
       {
-        "id": "ut1879e0PYE",
+        "id": "vlzFr2DpcEE",
         "title": "4K Chicago Lakefront 24/7 LIVE | Navy Pier, Playpen, Lake Shore Drive, Boats, O'Hare & Skyline"
       }
     ]
@@ -5806,7 +5876,7 @@
     "name": "Live Cam Yokohama Japan",
     "videos": [
       {
-        "id": "hLswXWRyiJA",
+        "id": "vcIzz0n7xWk",
         "title": "🔴Live Cam Yokohama Japan :横浜汽車道ライブカメラ"
       }
     ]
@@ -5839,12 +5909,12 @@
     "name": "NASA",
     "videos": [
       {
-        "id": "ROboUHfPUrU",
-        "title": "Live High-Definition Views from the International Space Station (Official NASA Stream)"
+        "id": "zY-ep8L9KGQ",
+        "title": "Live Video from the International Space Station (Official NASA Stream)"
       },
       {
-        "id": "M3HKLzjvKPc",
-        "title": "Live Video from the International Space Station (Official NASA Stream)"
+        "id": "1NnJYU17ulc",
+        "title": "Live High-Definition Views from the International Space Station (Official NASA Stream)"
       }
     ]
   },
@@ -5991,12 +6061,7 @@
     "id": "UCLm4NMiRgEwOAwY-tapTQag",
     "handle": "@kozylemorne6102",
     "name": "Kozy Le Morne",
-    "videos": [
-      {
-        "id": "572sFhjcWjs",
-        "title": "🔴 Île Maurice / Mauritius - At Kozy Le Morne"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCLmvtLuqca56l68QCETk1QQ",
@@ -6287,8 +6352,8 @@
     "name": "Vancouver Port Live",
     "videos": [
       {
-        "id": "lbJGwridnNc",
-        "title": "Vancouver LIVE Cam | Harbour and City Views | December 6, 2026"
+        "id": "2MlBHlN-QOg",
+        "title": "Vancouver LIVE Cam | Harbour and City Views | December 7, 2026"
       },
       {
         "id": "aq8s2lIbpCQ",
@@ -6371,7 +6436,7 @@
     "name": "SBGR LIVE",
     "videos": [
       {
-        "id": "8rO8JO9mkdw",
+        "id": "-Y-Xb_VIA-Y",
         "title": "SBGR LIVE 4K - Aeroporto Internacional de Guarulhos AO VIVO - GRU Airport"
       }
     ]
@@ -6557,7 +6622,7 @@
     "name": "East Hampton Library",
     "videos": [
       {
-        "id": "qPyIo92mIOE",
+        "id": "hEnJZaKYtvg",
         "title": "East Hampton Library Main Street Webcam"
       }
     ]
@@ -6763,7 +6828,7 @@
     "name": "Warsaw Livestream",
     "videos": [
       {
-        "id": "MBOTqwx6nP4",
+        "id": "ykTw54mLDuY",
         "title": "Warszawa na żywo 🇵🇱 | Warsaw LIVE – panorama i Stadion Narodowy / City Skyline & National Stadium"
       }
     ]
@@ -7017,7 +7082,7 @@
     "name": "NYC Ferry",
     "videos": [
       {
-        "id": "WmTYyVFajRM",
+        "id": "3J2NQhHoe0I",
         "title": "🔴 LIVE New York City Webcam | East River Ferry at East 34th St, Midtown Manhattan | NYC 24/7"
       }
     ]
@@ -7298,8 +7363,8 @@
     "name": "Hasan Yayında",
     "videos": [
       {
-        "id": "fk64ybvleFo",
-        "title": "Giresun Yaylaları Özel  Canlı Yayın  Müzikli Hepsi Bir Arada"
+        "id": "xyYunZZBXRg",
+        "title": "Kulakkaya  Yaylası Canlı Yayın Kamera 2"
       },
       {
         "id": "8ssl7hFvWh4",
@@ -7318,20 +7383,8 @@
         "title": "Kulakkaya Yaylası  Canlı Yayın Hareketli Camera"
       },
       {
-        "id": "ycvhAfgbWbo",
-        "title": "Giresun Boztekke Köyü Canlı Yayın"
-      },
-      {
         "id": "mcwNJM9qrCs",
         "title": "Bektaş Yaylası Canlı Yayın"
-      },
-      {
-        "id": "BUj2xI8N-vI",
-        "title": "Bulancak Giresun Manzara Canlı Yayın"
-      },
-      {
-        "id": "ORXTMvi90cc",
-        "title": "Paşakonağı Yaylası  Hareketli Camera Canlı Yayın"
       },
       {
         "id": "MMw0F-b-Q7c",
@@ -7375,15 +7428,11 @@
     "name": "SHOWME Caribbean",
     "videos": [
       {
-        "id": "qyaAALV4k90",
+        "id": "ednz8THWZpY",
         "title": "🏝️ Curaçao Live Cams: Willemstad • Mambo Beach • Klein Curaçao • Seaquarium"
       },
       {
-        "id": "om4lt0i8FFU",
-        "title": "✈️ LIVE December 6 | Maho Beach | SXM Airport St. Maarten (with ATC & Jetblasts)"
-      },
-      {
-        "id": "INLg3eLye8o",
+        "id": "-9Q6khxkHgQ",
         "title": "🌊 24/7 Caribbean Beach Cams: Aruba • St Maarten • Curacao • Bonaire"
       },
       {
@@ -7471,7 +7520,24 @@
     "id": "UCRy7SsOEylUcaFoOaaF7VXQ",
     "handle": "@caberfaepeaks186",
     "name": "Caberfae Peaks",
-    "videos": []
+    "videos": [
+      {
+        "id": "v9KxVxwzU9g",
+        "title": "Caberfae Peaks - South Peak"
+      },
+      {
+        "id": "DYIAd-5x48w",
+        "title": "Caberfae Peaks- East Peak Triple"
+      },
+      {
+        "id": "H8eQ0D_tQis",
+        "title": "Caberfae Peaks - North Peak"
+      },
+      {
+        "id": "tq-COKfY29I",
+        "title": "Caberfae Peaks - Arlo's Deck"
+      }
+    ]
   },
   {
     "id": "UCS1L1W8fD5AhyVsBFbELCfA",
@@ -7516,8 +7582,8 @@
     "name": "CanmoreAlberta.com",
     "videos": [
       {
-        "id": "0makIpWtov4",
-        "title": "The Shops of Canmore-Courtyard"
+        "id": "yByOpD-Os3I",
+        "title": "Views of Three Sisters from A Bear & Bison Inn"
       },
       {
         "id": "yzUnNOzUq5E",
@@ -7898,7 +7964,7 @@
     "name": "† Свято-Успенская Почаевская Лавра",
     "videos": [
       {
-        "id": "x8BI9xEeuQU",
+        "id": "8BWJGZTTBeQ",
         "title": "Пряма трансляція богослужіння † Свято-Успенська Почаївська Лавра"
       }
     ]
@@ -7953,6 +8019,14 @@
     "handle": "@WildEarth",
     "name": "WildEarth",
     "videos": [
+      {
+        "id": "zoXu97toFN8",
+        "title": "SafariLIVE Sunrise - 08 December 2026 - Members Only"
+      },
+      {
+        "id": "KpTQAIbDnio",
+        "title": "SafariLIVE Sunrise - Repeat - 08 December 2026"
+      },
       {
         "id": "HRO9PwoduE8",
         "title": "WildEarth Channel - AD FREE"
@@ -8056,7 +8130,12 @@
     "id": "UCVUyX8T-vYwJYraM6957r9Q",
     "handle": "@gosenjaku-hotel",
     "name": "GOSENJAKU HOTEL KAMIKOCHI",
-    "videos": []
+    "videos": [
+      {
+        "id": "Iv2VUE_UhRQ",
+        "title": "[4K] 上高地河童橋ライブカメラ KAMIKOCHI KAPPA-BASHI LIVE CAMERA"
+      }
+    ]
   },
   {
     "id": "UCVcXIDytvkhJibfTwqwwzNQ",
@@ -8324,7 +8403,7 @@
     "name": "Viviendas Vacacionales Canteras Vista Playa",
     "videos": [
       {
-        "id": "EUo7zZcm0TA",
+        "id": "z-Vd9L2_FFY",
         "title": "Viviendas vacacionales Canteras Vista Playa"
       }
     ]
@@ -8432,6 +8511,10 @@
     "name": "LivefromIreland - Live Streaming Webcams",
     "videos": [
       {
+        "id": "1laPYL8_k9c",
+        "title": "Live Webcam Rathmines Dublin Ireland"
+      },
+      {
         "id": "Fu7F6KKTO0s",
         "title": "Live Webcam Cabra Road Dublin Ireland  (Facing East)"
       },
@@ -8453,7 +8536,7 @@
       },
       {
         "id": "Abr7V_AsEMA",
-        "title": "The Brian Boru Pub Live Webcam Glasnevin Dublin Ireland"
+        "title": "The Brian Boru Pub Live Webcam Dublin Ireland ( January 2nd 2027 this stream will shutdown)"
       },
       {
         "id": "2UYUFoxWWIc",
@@ -8561,36 +8644,7 @@
     "id": "UCYUbNjkuE4lsr2v1Id2O1oA",
     "handle": "@abc7news",
     "name": "ABC7 News Bay Area",
-    "videos": [
-      {
-        "id": "_VqvVJfmyfs",
-        "title": "Treasure Island, California Live Cam | 24/7 Stream"
-      },
-      {
-        "id": "Lk0Z5ExUWL0",
-        "title": "Lake Tahoe, Nevada Live Cam | 24/7 Stream"
-      },
-      {
-        "id": "G8RIAgPxaMc",
-        "title": "San Francisco Live Camera | 24/7 Stream"
-      },
-      {
-        "id": "FLoSUN_Vrz4",
-        "title": "Vollmer Peak, California Live Camera | 24/7 Stream"
-      },
-      {
-        "id": "CHh_xNESvUg",
-        "title": "Emeryville, California Live Camera | 24/7 Stream"
-      },
-      {
-        "id": "CXYr04BWvmc",
-        "title": "San Francisco-Oakland Bay Bridge Live Camera | 24/7 Stream"
-      },
-      {
-        "id": "YUJl2vWNsWU",
-        "title": "LIVE: ABC7 News"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCYWJbeYvOMDm6avN5GaRa3Q",
@@ -8896,10 +8950,6 @@
         "title": "Banyan Food Market 🔴 Koh Samui | Thailand | Live Street cam"
       },
       {
-        "id": "CgzTXGekwTg",
-        "title": "Royal Muang Samui Villas 🔴 Choeng Mon beach in Koh Samui - Livestream on the beach"
-      },
-      {
         "id": "VQingzSE56U",
         "title": "Teddy Weed beach club | Lamai | Koh Samui | Thailand | Live on the beach"
       },
@@ -9165,6 +9215,10 @@
     "name": "Absolute Stream",
     "videos": [
       {
+        "id": "G5LnPkkdV0Q",
+        "title": "Porat Live - Hotel Margaret"
+      },
+      {
         "id": "lrOs3WOIDo8",
         "title": "Klimno Live - Lučica"
       },
@@ -9219,7 +9273,7 @@
     "name": "Sebinkarahisar Belediyesi",
     "videos": [
       {
-        "id": "OXpuvyyAPS0",
+        "id": "iWv51Fuu0h4",
         "title": "Şebinkarahisar Belediyesi-  Meydan Canlı Yayın"
       }
     ]
@@ -9903,7 +9957,12 @@
     "id": "UCeunW_050lqjYtDwGatMFvw",
     "handle": "@waterstreetinn3792",
     "name": "Water Street Inn",
-    "videos": []
+    "videos": [
+      {
+        "id": "8lW12EDpiLw",
+        "title": "Lift Bridge over the St. Croix River - Stillwater, Minnesota USA"
+      }
+    ]
   },
   {
     "id": "UCey3hahtkbKG9VrXTSotZoQ",
@@ -10079,7 +10138,7 @@
       },
       {
         "id": "9Pm6Ji6tm7s",
-        "title": "Movenpick Hotel Amsterdam Livestream | Panoramic Rooftop View - Amsterdam Central Station"
+        "title": "Movenpick Hotel Livestream Panoramic Rooftop View - Amsterdam Central Station"
       }
     ]
   },
@@ -10422,10 +10481,6 @@
         "title": "Kroměříž - Husovo náměstí"
       },
       {
-        "id": "L_S7qMrjNug",
-        "title": "Kroměříž - pohled SZ - panorama"
-      },
-      {
         "id": "LSRX_OQj9CY",
         "title": "Kroměříž - pohled východ"
       },
@@ -10620,6 +10675,10 @@
     "name": "Rotterdam Make It Happen Live.",
     "videos": [
       {
+        "id": "pkhlm60zWyg",
+        "title": "Live Stream - Rotterdam Blaak - Markthal, Kubuswoningen en Binnenrotte"
+      },
+      {
         "id": "2JyBX4a0-aA",
         "title": "Live Stream - Laurenskwartier, Binnenrotte"
       },
@@ -10686,7 +10745,12 @@
     "id": "UChRn7rTISPmDpgXdnMFBCzw",
     "handle": "@koninklijkeyachtclubnieuwp7311",
     "name": "Koninklijke Yacht Club Nieuwpoort",
-    "videos": []
+    "videos": [
+      {
+        "id": "WhYK9BFxOPE",
+        "title": "Livestream Koninklijke Yacht Club Nieuwpoort"
+      }
+    ]
   },
   {
     "id": "UCha0QKR45iw7FCUQ3-1PnhQ",
@@ -10721,6 +10785,10 @@
     "handle": "@climabcbrazil",
     "name": "CLIMA BC Brazil",
     "videos": [
+      {
+        "id": "uVQ7Yuhub0s",
+        "title": "Balneário Camboriú ao vivo - Avenida Atlântica"
+      },
       {
         "id": "TvqE032FjxI",
         "title": "Bombinhas ao vivo Santa Catarina BRAZIL"
@@ -10761,7 +10829,7 @@
     "name": "Yianni&#39;s Channel",
     "videos": [
       {
-        "id": "x0zmrgOjGvI",
+        "id": "-aiyDmE8e2o",
         "title": "Corfu / Kerkyra, Greece LIVE"
       }
     ]
@@ -10973,12 +11041,7 @@
     "id": "UCikz0RCl6lSQ2m8JTZpQ6jw",
     "handle": "@StBridesSpaHotelSaundersfoot",
     "name": "St Brides Spa Hotel",
-    "videos": [
-      {
-        "id": "gDbUG0oE0Dk",
-        "title": "St Brides Spa Hotel, Saundersfoot Live Webcam"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCj-Xm8j6WBgKY8OG7s9r2vQ",
@@ -11143,7 +11206,12 @@
     "id": "UCjeImUhRB1SLqN-svqDRJJw",
     "handle": "@radiopowertv",
     "name": "Power Pinamar",
-    "videos": []
+    "videos": [
+      {
+        "id": "nCcS2aWU--g",
+        "title": "CAMARAS VIVO PLAYA: Pinamar - Valeria del Mar - Carilo - Ostende - BUENOS AIRES - ARGENTINA AHORA"
+      }
+    ]
   },
   {
     "id": "UCjgiKi29C--6aW3pgn0l5JA",
@@ -11235,8 +11303,8 @@
     "name": "Belém-PA ao vivo em 4K",
     "videos": [
       {
-        "id": "r4udkUBX508",
-        "title": "Belém/PA"
+        "id": "n0Gv2a74moc",
+        "title": "ao vivo em Belém/PA"
       }
     ]
   },
@@ -11325,7 +11393,7 @@
     "name": "Portal 5900",
     "videos": [
       {
-        "id": "5Gzb3jw4Ltw",
+        "id": "kG3ZU2EIwfg",
         "title": "Cámara Meteorológica del Portal 5900 Villa Maria"
       }
     ]
@@ -11457,7 +11525,7 @@
     "name": "横浜港ライブカメラ",
     "videos": [
       {
-        "id": "EZQHWdlE9Qw",
+        "id": "s0FWUKS_Rmc",
         "title": "ライブカメラ　みなとみらい、ベイブリッジ、横浜港：Yokohama Port Live Camera"
       }
     ]
@@ -11610,7 +11678,7 @@
     "name": "ZeroEight",
     "videos": [
       {
-        "id": "YBXFDk9bs1Y",
+        "id": "bRY7kdBRsog",
         "title": "Miami Beach Live South Beach, Miami Beach LIVE 24/7"
       }
     ]
@@ -11728,20 +11796,7 @@
     "id": "UCmb7bNmgMb14pmlUsEd5e2Q",
     "handle": "@asafecg",
     "name": "ASAFEGI",
-    "videos": [
-      {
-        "id": "JlIfIsRpjys",
-        "title": "🔴 Girona Centre | Railcam en directe | ASAFEGI"
-      },
-      {
-        "id": "0zTOXdxQAp0",
-        "title": "🔴 Fornells de la Selva Nord, Girona | Railcam en directe | ASAFEGI"
-      },
-      {
-        "id": "_-zx2fSWpTU",
-        "title": "🔴 Fornells de la Selva Sud, Girona | Railcam en directe | ASAFEGI"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCmfdScmEuoS1LK8rJ-UnFtA",
@@ -11970,7 +12025,7 @@
     "videos": [
       {
         "id": "f_CtUNq1FR0",
-        "title": "Live Webcam Texel: Strand De Koog (Paal 20) Dikke Zeehond | Zeezicht (Livecam Strand & Nordsee)"
+        "title": "Live Webcam Texel: Strand De Koog (Paal 20) – Noordzee / Nordsee"
       },
       {
         "id": "sg-J_5KC8ZU",
@@ -11978,11 +12033,11 @@
       },
       {
         "id": "Hq2Qbcuph4w",
-        "title": "Live Webcam Texel: Paal 17 De Koog | Strand & Zeezicht (Livecam Strand & Nordsee)"
+        "title": "Live Webcam Texel: Paal 17 (De Koog) – Strand Noordzee / Nordsee"
       },
       {
         "id": "JHSeVkq5ikE",
-        "title": "Live Webcam Texel: Club 17 (Paal 17) | Strand & Beachclub (Livecam Strand & Lounge)"
+        "title": "Live Webcam Texel: Club 17 (Paal 17) – Beachclub & Noordzee / Nordsee"
       },
       {
         "id": "6nQgzl3jXY4",
@@ -11990,23 +12045,23 @@
       },
       {
         "id": "Di4WiSTX1oY",
-        "title": "Live Webcam Texel: Panorama De Koog | Strand, Duinen & Zee (Livecam Strand, Dünen & Meer)"
+        "title": "Live Webcam Texel: Panorama De Koog – Duinen, Strand & Zee / Nordsee"
       },
       {
         "id": "U8m7Fr6xMqM",
-        "title": "Live Webcam Den Helder: TESO Boot Texel | Haven & Veerboot (Livecam Texel Fähre)"
+        "title": "Live Webcam Texel: TESO Boot (Den Helder) – Veerboot / Fähre"
       },
       {
         "id": "YIefLlsHUVQ",
-        "title": "Live Webcam Texel: Paal 9 | Strand, Golven & Surfen (Livecam Strand, Wellen & Surfen)"
+        "title": "Live Webcam Texel: Paal 9 (Den Hoorn) – Strand, Surfen & Noordzee"
       },
       {
         "id": "Gq8dWezdEX8",
-        "title": "Live Webcam Texel: Kaap Noord (Paal 33) | Strand & Uitzicht Vlieland (Livecam & Blick auf Vlieland)"
+        "title": "Live Webcam Texel: Kaap Noord (Paal 33) – Strand, Vlieland & Waddenzee"
       },
       {
         "id": "NYGtSbvt6d0",
-        "title": "Live Webcam Texel: Haven Oudeschild | Vissershaven & Kotters (Livecam Fischerhafen & Kutter)"
+        "title": "Live Webcam Texel: Haven Oudeschild – Vissershaven, Kotters & Hafen"
       }
     ]
   },
@@ -12199,8 +12254,8 @@
     "name": "webcamsdemexico",
     "videos": [
       {
-        "id": "ixTboBgUDHc",
-        "title": "🚨EN VIVO: ¡A REVENTAR Bellas Artes! Fiesta de las Artes (80 años del INBAL)"
+        "id": "XhAMSwvODxg",
+        "title": "🚨 Regresa la CONTINGENCIA AMBIENTAL para mañana 🚨 | Bellas Artes #Envivo"
       },
       {
         "id": "kDSM4rAAu5o",
@@ -12257,10 +12312,6 @@
     "name": "AirlineVideosLive+",
     "videos": [
       {
-        "id": "3OyAe-kCDdw",
-        "title": "🔴 LIVE LAXPlane Spotting — Behind-the-Scenes with the Plane Jockey Kevin (December 6th, 2026)"
-      },
-      {
         "id": "KzsNnyN8D_Q",
         "title": "🔴LIVE 24/7 LAX Airport Action Runways 25L & 25R | LIVE Plane Spotting with ATC!"
       },
@@ -12274,18 +12325,18 @@
     "id": "UCp0JDrW-paEyE_pTehxDZKg",
     "handle": "@mysteinbach",
     "name": "mySteinbach",
-    "videos": [
-      {
-        "id": "pMvsMubNnO0",
-        "title": "Steinbach Live Stream"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCp1ojgNJ8mNWdMDsdcMRA2Q",
     "handle": "@StGeorgeTower",
     "name": "St. George Tower",
-    "videos": []
+    "videos": [
+      {
+        "id": "1kvGNR_A3DY",
+        "title": "Live NYC Brooklyn Bridge, Lower Manhattan & New York Harbor Cam"
+      }
+    ]
   },
   {
     "id": "UCp2wwvvhIxKlh44p7tH-s_w",
@@ -12336,7 +12387,7 @@
     "name": "Customs House 1897🇨🇦",
     "videos": [
       {
-        "id": "ttbmCs2l2ug",
+        "id": "h1JXkSBK2zQ",
         "title": "Tilley Cam -  24/7 Harbour Cam - Port aux Basques, Newfoundland - Live Stream"
       }
     ]
@@ -12347,11 +12398,11 @@
     "name": "Beaker &amp; Honeydew",
     "videos": [
       {
-        "id": "-pKju868UJI",
+        "id": "lDzH_2ZzZOI",
         "title": "LIVE 24/7 | Philadelphia International Airport (PHL) with AirNav Radar Flight Data"
       },
       {
-        "id": "v0HTHqijsm0",
+        "id": "xzEZ6KK0tXc",
         "title": "LIVE 24/7 | International Space Station (ISS) Communications"
       },
       {
@@ -12474,10 +12525,6 @@
       {
         "id": "pobB4JkToSo",
         "title": "Puerto de San Antonio  En Vivo"
-      },
-      {
-        "id": "yRxNgQ6y6wU",
-        "title": "Avenida Centenario,  En Vivo"
       },
       {
         "id": "obYSVVM7RB0",
@@ -12651,24 +12698,7 @@
     "id": "UCqH_TI67yWOokRzZi5g1fMg",
     "handle": "@FOX56News",
     "name": "FOX 56 News",
-    "videos": [
-      {
-        "id": "QWyL05dgoKA",
-        "title": "Somerset, KY Live Weather Cam | Lake Cumberland Regional Hospital | FOX 56 News"
-      },
-      {
-        "id": "zKD1KFMcydQ",
-        "title": "Lexington, KY Live Weather Cam | Chevy Chase | FOX 56 News"
-      },
-      {
-        "id": "Nhv1R0joueg",
-        "title": "Paris, KY Live Weather Cam | Dan Cummins Auto Group | FOX 56 News"
-      },
-      {
-        "id": "s8Z7ilYRbYM",
-        "title": "Richmond, KY Live Weather Cam | FOX 56 News"
-      }
-    ]
+    "videos": []
   },
   {
     "id": "UCqM2TLKtIJlAPiWk46zyjNw",
@@ -12704,7 +12734,7 @@
     "name": "Hawick TV",
     "videos": [
       {
-        "id": "beQZO0zKshE",
+        "id": "SjVvL6Q7tGA",
         "title": "Hawick TV LiveCam - The High Street"
       }
     ]
@@ -12888,10 +12918,6 @@
     "handle": "@packerysurfcam",
     "name": "packerysurfcam",
     "videos": [
-      {
-        "id": "jS3O5KEzEr0",
-        "title": "Packery Surf Cam LIVE | Corpus Christi Surf Cam | North Padre Island 2026-12-06"
-      },
       {
         "id": "5s6X2045OTs",
         "title": "Packery Surf Cam LIVE | Corpus Christi Surfing & Surf Cam | Texas Surf | North Padre Island"
@@ -13324,6 +13350,10 @@
     "handle": "@maaxcamaovivo",
     "name": "Maaxcam Ao Vivo",
     "videos": [
+      {
+        "id": "StVneat4LgI",
+        "title": "Aeroporto Internacional de Florianópolis Ao vivo COM FONIA- Box de Cross Academia"
+      },
       {
         "id": "zj59HTATvlc",
         "title": "Florianópolis: Mix de Câmeras | 1 e 2 de Dezembro de 2026 🌴🌊"
@@ -13987,7 +14017,32 @@
     "id": "UCwNfkYp9gKIvQDN1kPhpCsQ",
     "handle": "@FSTNET-ro9cc",
     "name": "F.S.T. NET 大阪",
-    "videos": []
+    "videos": [
+      {
+        "id": "PMRS9uENB6E",
+        "title": "大阪ライブカメラ　【LIVE】Ｆ.Ｓ.Ｔ.ＮＥＴ提供  大阪　ライブカメラ　北新地本通　ダーリンビル"
+      },
+      {
+        "id": "ztXjQgNxi4o",
+        "title": "大阪ライブカメラ　大阪・コリアタウン【LIVE】24時間ライブカメラ｜超高感度カラー｜街の様子・観光・防犯｜FST.NET"
+      },
+      {
+        "id": "aVAO2wSUsPo",
+        "title": "大阪ライブカメラ　【LIVE】大阪・心斎橋　（長堀通り交差）新橋交差点　F.S.T.NET提供　高感度・高画質ライブカメラ"
+      },
+      {
+        "id": "YZMZSqz9fx8",
+        "title": "大阪ライブカメラ　【LIVE】大阪 心斎橋 ユニクロ前 24時間ライブカメラ｜高感度屋外IPカメラ配信｜FST.NET"
+      },
+      {
+        "id": "9UYFGM8CGt0",
+        "title": "大阪ライブカメラ【LIVE】Ｆ.Ｓ.Ｔ.ＮＥＴ 提供✨ 超高感度ライブカメラ 　門真市コストコ　三井アウトレット前"
+      },
+      {
+        "id": "K2r6YQhLqCg",
+        "title": "大阪ライブカメラ【LIVE】 門真IC 北行 ライブカメラ映像配信中！🌙 夜間でも遠くまで鮮明に映せる “超高感度ネットワークカメラ” を設置。渋滞情報のチェックや、周辺の交通状況確認に"
+      }
+    ]
   },
   {
     "id": "UCwTBv_iSPKJZ8jAeeDPJZnw",
@@ -13999,7 +14054,12 @@
     "id": "UCwVl4_BwKI7SXN4tztuR7Fg",
     "handle": "@townsvilleport",
     "name": "Port of Townsville",
-    "videos": []
+    "videos": [
+      {
+        "id": "EabbsMllaIc",
+        "title": "Truck Queue Cam"
+      }
+    ]
   },
   {
     "id": "UCwYQ0fEcfhpVdmzVF2jr2gA",
@@ -14565,7 +14625,12 @@
     "id": "UCyJ_WqTXFf1Wx6YiBR9CHxw",
     "handle": "@rogerstokes3320",
     "name": "Roger Stokes",
-    "videos": []
+    "videos": [
+      {
+        "id": "HsEDO4JgTiM",
+        "title": "Woodbury webcam live!"
+      }
+    ]
   },
   {
     "id": "UCycdLbuODd-iBKVR13zfPsg",
