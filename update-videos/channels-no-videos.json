@@ -438,12 +438,6 @@
     "date": "2026-12-12"
   },
   {
-    "id": "UCaEdUtLbgjtDdfZfDYCllXQ",
-    "handle": "@Orçamentos.Fácil",
-    "name": "Orçamentos Fácil_OSF",
-    "date": "2026-12-15"
-  },
-  {
     "id": "UCoCDMhln4bHUt5Md4C9DEEw",
     "handle": "@OldSchoolPortIsaac",
     "name": "Old School Hotel Port Isaac",
@@ -480,45 +474,111 @@
     "date": "2026-12-17"
   },
   {
-    "id": "UCr7GtOadmMI2KMfei9yElxQ",
-    "handle": "@Billyforce",
-    "name": "Billyforce Entertainment",
-    "date": "2026-12-17"
+    "id": "UC1tBnbs03VJ34oLD8cmJSVw",
+    "handle": "@WebcamTaxi",
+    "name": "Webcamtaxi",
+    "date": "2026-12-19"
   },
   {
-    "id": "UCAfi6hcs4a9Zk1zNShCuxfA",
-    "handle": "@MajesticBeachTowers",
-    "name": "Majestic Beach Towers",
-    "date": "2026-12-18"
+    "id": "UC4Wd3aS1XKA39dCveZExSkg",
+    "handle": "@oneandmoreaviation",
+    "name": "One and More Aviation ",
+    "date": "2026-12-19"
   },
   {
-    "id": "UCD-Hv0aJkZz0isAwOtFErVg",
-    "handle": "@SingReef",
-    "name": "SingReef",
-    "date": "2026-12-18"
+    "id": "UC52X5wxOL_s5yw0dQk7NtgA",
+    "handle": "@AssociatedPress",
+    "name": "Associated Press",
+    "date": "2026-12-19"
   },
   {
-    "id": "UCE5uxiZBrhwFPwzlSfmdWQA",
-    "handle": "@RailwayLiveCamera",
-    "name": "Tokyo Akabane Live Camera",
-    "date": "2026-12-18"
+    "id": "UC5oMexvQVrM4qNNVFK7M7Yw",
+    "handle": "@Sondelaterre",
+    "name": "Le Son de la terre",
+    "date": "2026-12-19"
   },
   {
-    "id": "UCPPFGmTUyM4iDIgp2_zJi5g",
-    "handle": "@itscomch",
-    "name": "iTSCOM",
-    "date": "2026-12-18"
+    "id": "UCBJJokElYEP8W1Q4O_8-o7Q",
+    "handle": "@valdisereonline",
+    "name": "Val d&#39;Isère Online",
+    "date": "2026-12-19"
   },
   {
-    "id": "UCv9D0xATZ18lnDzhWVEtnIA",
-    "handle": "@citycoldwatermi",
-    "name": "City of Coldwater MI",
-    "date": "2026-12-18"
+    "id": "UCCLnJzwda_Kcdkok3et7n0A",
+    "handle": "@kabukicho-1",
+    "name": "歌舞伎町 ライブ ちゃんねる『 Kabukicho Live Channel 』",
+    "date": "2026-12-19"
   },
   {
-    "id": "UCWoKJ5pXD_mxTEjJ5Q6bWSA",
-    "handle": "@arillascorfulivestreaming7536",
-    "name": "Arillas Corfu LIVE streaming",
-    "date": "2026-12-18"
+    "id": "UCEzKRcMZmlfOKttfdgEcFHQ",
+    "handle": "@chiemseepanorama",
+    "name": "Hotel ChiemseePanorama",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "UCfHv7aRXqCYcNsqKGrQJUIQ",
+    "handle": "@firstprescle",
+    "name": "The First Presbyterian Church in Cleveland",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "UCg2SeSF9iIsLdc84jXl_bTg",
+    "handle": "@cubapolak",
+    "name": "CubaLibre",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "UChRn7rTISPmDpgXdnMFBCzw",
+    "handle": "@koninklijkeyachtclubnieuwp7311",
+    "name": "Koninklijke Yacht Club Nieuwpoort",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "UCjeImUhRB1SLqN-svqDRJJw",
+    "handle": "@radiopowertv",
+    "name": "Power Pinamar",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "UCJk1ArOmeKdyMyvONIWPMfw",
+    "handle": "@DeltaYacht",
+    "name": "Delta Yacht",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "UCJTTzETV9AfJYvTmCWO-3rQ",
+    "handle": "@AlisaandDanny",
+    "name": "Alisa Collins",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "UCOaW0M7OYKYHobYpci2HiWw",
+    "handle": "@VilladelPalmarLoreto",
+    "name": "VilladelPalmarLoreto",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "UCQJE3qm7Sjc5-JXAYjAfkrw",
+    "handle": "@-ishigakiisland-2224",
+    "name": "石垣島ライブカメラ -ishigaki island-",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "UCsGBhUD-AhuP4t1xoJ0F-vw",
+    "handle": "@apartmentanita4992",
+    "name": "Apartment Anita",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "UCW8Dk5-ahwqP1-4fk0pqHCw",
+    "handle": "@serenaresort",
+    "name": "Serena Waterpark &amp; Ski",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "UCyJ_WqTXFf1Wx6YiBR9CHxw",
+    "handle": "@rogerstokes3320",
+    "name": "Roger Stokes",
+    "date": "2026-12-19"
   }
 ]
