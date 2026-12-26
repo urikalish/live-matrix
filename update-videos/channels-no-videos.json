@@ -204,12 +204,6 @@
     "date": "2026-09-14"
   },
   {
-    "id": "UCwTBv_iSPKJZ8jAeeDPJZnw",
-    "handle": "@madeiraairportlive",
-    "name": "Madeira Airport Live",
-    "date": "2026-09-14"
-  },
-  {
     "id": "UCsghjvIsGFKH2cAjbRt7g6w",
     "handle": "@novascotiawebcams",
     "name": "Nova Scotia Webcams",
@@ -421,8 +415,8 @@
   },
   {
     "id": "UCpI9GLMAgiGTKyFnsmbptuQ",
-    "handle": "",
-    "name": "",
+    "handle": "@BeakerHoneydew_Adventures",
+    "name": "Beaker &amp; Honeydew Adventures",
     "date": "2026-12-21"
   },
   {
@@ -504,39 +498,9 @@
     "date": "2026-12-25"
   },
   {
-    "id": "UC6q_hfBThkGdmQ5Vb4kWjWA",
-    "handle": "@FlightFocus365",
-    "name": "Flight Focus 365",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "UC7WAqB7dyv1t8jKunD-8krA",
-    "handle": "@L.A.FLIGHTS",
-    "name": "L.A FLIGHTS",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "UC8V1W5qNE8s3vgQWEQHpsKQ",
-    "handle": "@KranjskaGoraSi",
-    "name": "Kranjska Gora",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "UCBYdpmbZ8V1zVNXb8XFyQmg",
-    "handle": "@WeatherItaly",
-    "name": "Weather Sicily",
-    "date": "2026-12-25"
-  },
-  {
     "id": "UCdLE2nyW8fg3hh9Pogq824g",
     "handle": "@businesscontrol",
     "name": "Business Control MONITORING",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "UCdmrMySXycO_2dIiZnQ1k-g",
-    "handle": "@kjdbum7967",
-    "name": "KJD BUM",
     "date": "2026-12-25"
   },
   {
@@ -546,33 +510,63 @@
     "date": "2026-12-25"
   },
   {
-    "id": "UCKqAJfYEVCPLbdgOm8QqSQg",
-    "handle": "@DirectoNatura",
-    "name": "DIRECTO NATURA",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "UCO2GE8hSiTUd96q5ER17bMA",
-    "handle": "@clearwaterbeachlive7952",
-    "name": "Clearwater Beach Live",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "UCpzi8BbsXCUoSlfbTBDMRKA",
-    "handle": "@MedjugorjeTodayLive",
-    "name": "Medjugorje Today Live",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "UCYIDC8uaWwWoYTgrSWP-_GA",
-    "handle": "@SatelliteBeachLive",
-    "name": "SatelliteBeachLive",
-    "date": "2026-12-25"
-  },
-  {
     "id": "UCzu3l_vz2bu2xn4bOo3eF_g",
     "handle": "@ScarboroughBeach",
     "name": "Scarborough Beach",
     "date": "2026-12-25"
+  },
+  {
+    "id": "UC029bcZGqxOsRkvWrZLhgKQ",
+    "handle": "@ChamberlinNature",
+    "name": "Chamberlin Nature",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "UC13OHbp8jtFgUgRD2YASQ8g",
+    "handle": "@Tahug",
+    "name": "Tahug",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "UC7UzAjbjzvekhio8uEJXCpw",
+    "handle": "@akt5868",
+    "name": "AKT秋田テレビ（公式）",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "UCagckRRHeGkG7iwPl91hUpg",
+    "handle": "@LiveNorway",
+    "name": "Live Norway",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "UCARB8y6PuoOBjZXJKIG-LDw",
+    "handle": "@TaoyuanTravel",
+    "name": "Taoyuan Travel | Taiwan",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "UCjpE7UdNq6oK5mOBKGjpjgA",
+    "handle": "@woodlandscam",
+    "name": "Woodlands Cam",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "UCOjscjEL-lGZVP-2uooEuCA",
+    "handle": "@libraryvideos",
+    "name": "East Hampton Library",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "UCtnuAOh7DrspJt9K7bzXQOw",
+    "handle": "@ti.skyglasscanela",
+    "name": "TI - Skyglass Canela",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "UCuSeVCzI21lPeKnIzZehFPQ",
+    "handle": "@SantuárioNacionaldeAparecida",
+    "name": "Santuário Nacional de Aparecida",
+    "date": "2026-12-26"
   }
 ]
