@@ -138,12 +138,6 @@
     "date": "2026-07-30"
   },
   {
-    "id": "UCzki8JOvVr95qFXmY-pbOqw",
-    "handle": "@chumbinho.aviacao.nasnuvens",
-    "name": "chumbinho.aviacao.nasnuvens",
-    "date": "2026-08-31"
-  },
-  {
     "id": "UCgorAQVJpb1Zf3S0gk_2gsA",
     "handle": "@FloridaKeysWebcams",
     "name": "Florida Keys Webcams",
@@ -396,18 +390,6 @@
     "date": "2026-12-16"
   },
   {
-    "id": "UCjeImUhRB1SLqN-svqDRJJw",
-    "handle": "@radiopowertv",
-    "name": "Power Pinamar",
-    "date": "2026-12-19"
-  },
-  {
-    "id": "UCayE6-RHoYoIcnqp36o4Rjg",
-    "handle": "@sebinkarahisarbelediyesi",
-    "name": "Sebinkarahisar Belediyesi",
-    "date": "2026-12-21"
-  },
-  {
     "id": "UCpcQw8euHeDXiI7yJAvNzpQ",
     "handle": "@carronfarm",
     "name": "Carron Farm",
@@ -423,12 +405,6 @@
     "id": "UCtZdd8-WlpOVxDaWbbeTmZQ",
     "handle": "@BatsiLiveStreaming",
     "name": "Batsi Live Streaming",
-    "date": "2026-12-21"
-  },
-  {
-    "id": "UCVwWET2HAacXoiOyDUWaFNA",
-    "handle": "@eecoips2391",
-    "name": "EECO IPS",
     "date": "2026-12-21"
   },
   {
@@ -474,12 +450,6 @@
     "date": "2026-12-24"
   },
   {
-    "id": "UC9diDJiKGl6K0TuugYZxNkQ",
-    "handle": "@MountWashingtonCogRailway",
-    "name": "Mount Washington Cog Railway",
-    "date": "2026-12-24"
-  },
-  {
     "id": "UCmP2ra7DF80Yb1cy0HW3gxg",
     "handle": "",
     "name": "",
@@ -498,33 +468,15 @@
     "date": "2026-12-25"
   },
   {
-    "id": "UCE5uxiZBrhwFPwzlSfmdWQA",
-    "handle": "@RailwayLiveCamera",
-    "name": "Tokyo Akabane Live Camera",
-    "date": "2026-12-25"
-  },
-  {
     "id": "UCOjscjEL-lGZVP-2uooEuCA",
     "handle": "@libraryvideos",
     "name": "East Hampton Library",
     "date": "2026-12-26"
   },
   {
-    "id": "UC-2KSeUU5SMCX6XLRD-AEvw",
-    "handle": "@ExploreLiveNatureCams",
-    "name": "Explore Live Nature Cams",
-    "date": "2026-12-27"
-  },
-  {
     "id": "UC7WAqB7dyv1t8jKunD-8krA",
     "handle": "@L.A.FLIGHTS",
     "name": "L.A FLIGHTS",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "UCg2SeSF9iIsLdc84jXl_bTg",
-    "handle": "@cubapolak",
-    "name": "CubaLibre",
     "date": "2026-12-27"
   },
   {
@@ -540,57 +492,111 @@
     "date": "2026-12-27"
   },
   {
-    "id": "UCmXB98lpzelFrlryV2llXUQ",
-    "handle": "@OxMartinSchool",
-    "name": "Oxford Martin School",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "UCmYyJaUxYiF5IbLx-0jFXHQ",
-    "handle": "@TheRealSamuiWebcam",
-    "name": "The Real Samui Webcam",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "UCPQHImqkYaf7h3PzfQI9OmA",
-    "handle": "@boesenlaw523",
-    "name": "Boesen Law",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "UCq98H_F-q68aUmEGxaVAJ7A",
-    "handle": "@cctvdishubdemak",
-    "name": "CCTV DISHUB KAB. DEMAK",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "UCT7oADZixDIEzbUtWFNA-QA",
-    "handle": "@webcamvetruse2915",
-    "name": "Webcam Větruše",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "UCTxbcyVwno_EieQpV_fsyCw",
-    "handle": "@sneekismeer2914",
-    "name": "Sneek is Meer",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "UCVcXIDytvkhJibfTwqwwzNQ",
-    "handle": "@CharlevoixCam",
-    "name": "CharlevoixCam",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "UCwTBv_iSPKJZ8jAeeDPJZnw",
-    "handle": "@madeiraairportlive",
-    "name": "Madeira Airport Live",
-    "date": "2026-12-27"
-  },
-  {
     "id": "UCXSI6Bg-nmmr6lXlnWTLGdw",
     "handle": "@krishudson8837",
     "name": "Kris Hudson",
     "date": "2026-12-27"
+  },
+  {
+    "id": "UC029bcZGqxOsRkvWrZLhgKQ",
+    "handle": "@ChamberlinNature",
+    "name": "Chamberlin Nature",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UC0rJhAKP1lwheT7-1ScnFOg",
+    "handle": "@seatowsouthshore",
+    "name": "Sea Tow South Shore",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UC6bRB9N7EyMijsauPttAvfg",
+    "handle": "@skarsvagbygdelaglivecam9253",
+    "name": "Skarsvåg bygdelag live cam",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UC6q_hfBThkGdmQ5Vb4kWjWA",
+    "handle": "@FlightFocus365",
+    "name": "Flight Focus 365",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UC8qCc7sF9hSjP-U0TiaO5Tw",
+    "handle": "@CliffHouseLive",
+    "name": "Cliff House Live",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UCARB8y6PuoOBjZXJKIG-LDw",
+    "handle": "@TaoyuanTravel",
+    "name": "Taoyuan Travel | Taiwan",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UCFbd69s_b63mA7qvpnG6U8Q",
+    "handle": "@news8nowcitycam282",
+    "name": "News 8 Now City Cam",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UCfQciJ8PpgWDOocrMPxLkTw",
+    "handle": "@ThreeRiversCommunityofMaine",
+    "name": "Three Rivers Community of Maine",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UCgB_8lC4ZwaYxMKhfDatXyw",
+    "handle": "@trelleborgskommun3034",
+    "name": "Trelleborgs Kommun",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UCGb_c0j3vHX1cJNYhhiAKYA",
+    "handle": "@GoldysFarmSanctuar-vv3vi",
+    "name": "Goldy&#39;s Farm Live (www.GoldysFarm.com)",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UCGOxU-8iNOeoG3a337shXoA",
+    "handle": "@DeerfieldBeachLive",
+    "name": "Deerfield Beach Live",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UCjpE7UdNq6oK5mOBKGjpjgA",
+    "handle": "@woodlandscam",
+    "name": "Woodlands Cam",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UCKCzGw8r-dQWkxWTaLvj2qg",
+    "handle": "@portst-laurent-du-varyci3661",
+    "name": "PORT SAINT LAURENT DU VAR",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UCp2wwvvhIxKlh44p7tH-s_w",
+    "handle": "@Hamptons",
+    "name": "Hamptons. com",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UCQsD9rKnDZ7Fik7D22bI0gw",
+    "handle": "@cityoffairhope",
+    "name": "City of Fairhope",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UCtnuAOh7DrspJt9K7bzXQOw",
+    "handle": "@ti.skyglasscanela",
+    "name": "TI - Skyglass Canela",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "UCzg0KOwc3ZgoHxirtFTHFpw",
+    "handle": "@ajuntamentcalongeisantanto4188",
+    "name": "ajcalonge",
+    "date": "2026-12-28"
   }
 ]
